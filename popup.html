@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Bookmark</title>
+  <style>
+    body {
+      width: 300px;
+      padding: 10px;
+      font-family: Arial, sans-serif;
+    }
+    .bookmark-list {
+      max-height: 400px;
+      overflow-y: auto;
+    }
+    .bookmark-item {
+      padding: 8px;
+      border-bottom: 1px solid #eee;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .bookmark-item:hover {
+      background-color: #f5f5f5;
+    }
+    .bookmark-title {
+      margin: 0;
+      font-size: 14px;
+      color: #333;
+      text-decoration: none;
+    }
+    .delete-btn {
+      background: none;
+      border: none;
+      color: #ff4444;
+      cursor: pointer;
+      padding: 4px;
+    }
+  </style>
+</head>
+<body>
+  <h2>我的收藏</h2>
+  <div id="bookmarkList" class="bookmark-list"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

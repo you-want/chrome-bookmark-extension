@@ -1,0 +1,60 @@
+.smart-bookmark-btn {
+  position: fixed !important;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: linear-gradient(145deg, #55c559, #45a049);
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+  box-shadow: 5px 5px 15px rgba(0,0,0,0.2),
+              -5px -5px 15px rgba(255,255,255,0.1);
+  transition: all 0.3s ease;
+  z-index: 999999;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  user-select: none;
+  touch-action: none;
+  transform-style: preserve-3d;
+  perspective: 1000px;
+  will-change: transform;
+  pointer-events: auto;
+}
+
+.bookmark-item {
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.bookmark-favicon {
+  width: 16px;
+  height: 16px;
+  margin-right: 8px;
+  object-fit: contain;
+}
+
+.smart-bookmark-btn:hover {
+  background: linear-gradient(145deg, #5bd55f, #4ab04e);
+  transform: translateY(-2px) rotateX(5deg);
+  box-shadow: 8px 8px 20px rgba(0,0,0,0.25),
+              -8px -8px 20px rgba(255,255,255,0.15);
+}
+
+.smart-bookmark-btn svg {
+  width: 16px;
+  height: 16px;
+}
+
+.smart-bookmark-btn.bookmarked {
+  background: linear-gradient(145deg, #2196F3, #1976D2);
+}
+
+.smart-bookmark-btn.bookmarked:hover {
+  background: linear-gradient(145deg, #2ba4ff, #1e88e5);
+  transform: translateY(-2px) rotateX(5deg);
+}
